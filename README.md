@@ -5,7 +5,7 @@ interfaces and pushes machine state into Home Assistant — no HACS
 integration, no MQTT broker, just a small always-on Python service and
 HA's own REST API.
 
-Born out of [Shop_Assistant](https://github.com/rydanmechfi/Shop_Assistant)
+Born out of [Shop_Assistant](https://github.com/MechFi-Designs/Shop_Assistant)
 (the shop's Home Assistant / ESPHome project) needing two things from the
 mill: an easy way to copy "Gauge Length" tool-offset values into a CAM
 program without walking over to read the control screen, and an
@@ -31,7 +31,7 @@ against a real machine:
 
 See `haas_params.py` for the exact confirmed mapping (MTConnect data-item
 IDs, Q-command macro variables) and
-[Shop_Assistant's CLAUDE.md](https://github.com/rydanmechfi/Shop_Assistant/blob/main/CLAUDE.md)
+[Shop_Assistant's CLAUDE.md](https://github.com/MechFi-Designs/Shop_Assistant/blob/main/CLAUDE.md)
 ("Haas Super Mini Mill" section) for the full recon writeup, including how
 each value was cross-validated between the two interfaces before being
 trusted.
@@ -93,7 +93,7 @@ LXC, in this project's case) on the same LAN segment as the mill and Home
 Assistant. Pure standard library — no `pip install` needed.
 
 ```bash
-git clone https://github.com/rydanmechfi/haas-mill-bridge.git /opt/haas-mill-bridge
+git clone https://github.com/MechFi-Designs/haas-mill-bridge.git /opt/haas-mill-bridge
 cd /opt/haas-mill-bridge
 cp .env.example .env
 # edit .env: set HA_TOKEN to a long-lived access token
